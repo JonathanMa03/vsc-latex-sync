@@ -21,6 +21,7 @@ The material were created as a personal "To-Go" reference covering topics in sta
 | [EN.553.747](747_MathOfDataScience/747_main.pdf) | Mathematics of Data Science | FA25 | 12/31/2025 |
 | [EN.553.761](761_NonlinearOptimization1/761_main.pdf) | Nonlinear Optimization 1 | FA26 | 10/22/2026 |
 | [EN.553.762](762_NonlinearOptimization2/762_main.pdf) | Nonlinear Optimization 2 | SP26 | 5/20/2026 |
+| [EN.553.770](770_CausalInference/770_main.pdf) | Causal Inference | SP26 | 12/20/2026 |
 
 Misc. Notes:
 - `techtools`: Various lingo to prep for interviews in BME, AI, Finance, etc.
